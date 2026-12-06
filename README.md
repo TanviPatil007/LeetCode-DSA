@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0189-rotate-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Dynamic Programming
