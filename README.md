@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0560-subarray-sum-equals-k](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0560-subarray-sum-equals-k) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Divide and Conquer
 |  |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0258-add-digits) |
 | [0507-perfect-number](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0507-perfect-number) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Dynamic Programming
 |  |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0258-add-digits) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Prefix Sum
 |  |
@@ -112,4 +115,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0182-duplicate-emails](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0182-duplicate-emails) |
 | [0183-customers-who-never-order](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0183-customers-who-never-order) |
 | [0511-game-play-analysis-i](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0511-game-play-analysis-i) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 <!---LeetCode Topics End-->
