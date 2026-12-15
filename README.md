@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0258-add-digits) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0189-rotate-array) |
+| [0258-add-digits](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0258-add-digits) |
 | [0507-perfect-number](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0507-perfect-number) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Dynamic Programming
@@ -82,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0258-add-digits) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Prefix Sum
 |  |
