@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0152-maximum-product-subarray) |
 | [0189-rotate-array](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0283-move-zeroes) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0258-add-digits) |
 | [0507-perfect-number](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0507-perfect-number) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0258-add-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -124,4 +127,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/TanviPatil007/LeetCode-DSA/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
